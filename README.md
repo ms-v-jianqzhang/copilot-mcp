@@ -19,10 +19,10 @@ Book Database MCP Server exposes a simple set of tools that let an MCP-capable a
 - Validation: Input schemas are validated with `zod` for each tool.
 - Data: `src/data/books.json` (basic list) and `src/data/books-details.json` (summaries and dates).
 - Tools implemented in `src/index.ts`:
-	- `get-book-by-isbn` — takes `isbn: string` (10 chars)
-	- `get-book-by-title` — takes `title: string`
-	- `get-books-by-titles` — takes `titles: string[]`
-	- `get-books-by-isbn-list` — takes `isbnList: string[]` (10-char items)
+  - `get-book-by-isbn` — takes `isbn: string` (10 chars)
+  - `get-book-by-title` — takes `title: string`
+  - `get-books-by-titles` — takes `titles: string[]`
+  - `get-books-by-isbn-list` — takes `isbnList: string[]` (10-char items)
 
 ## Setup
 
@@ -59,7 +59,7 @@ node build/index.js
 
 When running successfully you should see an informational message on stderr similar to:
 
-```
+```log
 Book database MCP Server running on stdio
 ```
 
@@ -70,19 +70,16 @@ You don't need to start the server manually during the demo as it will be starte
 The server exposes the tool names listed above. Example calls (conceptual):
 
 - Get details by ISBN:
-
-	Tool: `get-book-by-isbn`
-	Input: `{ "isbn": "0451524935" }`  # returns details for "1984"
+  - Tool: `get-book-by-isbn`
+  - Input: `{ "isbn": "0451524935" }`  # returns details for "1984"
 
 - Get basic info by title:
-
-	Tool: `get-book-by-title`
-	Input: `{ "title": "The Hobbit" }`
+  - Tool: `get-book-by-title`
+	- Input: `{ "title": "The Hobbit" }`
 
 - Batch lookup by titles:
-
-	Tool: `get-books-by-titles`
-	Input: `{ "titles": ["1984", "Brave New World"] }`
+  - Tool: `get-books-by-titles`
+  - Input: `{ "titles": ["1984", "Brave New World"] }`
 
 ## Data
 
