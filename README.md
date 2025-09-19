@@ -75,7 +75,7 @@ The server exposes the tool names listed above. Example calls (conceptual):
 
 - Get basic info by title:
   - Tool: `get-book-by-title`
-	- Input: `{ "title": "The Hobbit" }`
+  - Input: `{ "title": "The Hobbit" }`
 
 - Batch lookup by titles:
   - Tool: `get-books-by-titles`
